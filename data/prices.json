@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:33:17.815Z",
+  "updatedAt": "2026-12-08T17:42:43.173Z",
   "registrars": [
     {
       "id": "porkbun",
@@ -1122,8 +1122,8 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 7.96,
-          "renew": 7.96,
+          "register": 7.95,
+          "renew": 7.95,
           "transfer": 0
         }
       }
@@ -2273,9 +2273,9 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 8.67,
-          "renew": 9.19,
-          "transfer": 9.01
+          "register": 8.64,
+          "renew": 9.13,
+          "transfer": 8.95
         }
       }
     },
@@ -3267,8 +3267,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 7.96,
-          "renew": 7.96,
+          "register": 7.95,
+          "renew": 7.95,
           "transfer": 0
         }
       }
@@ -7303,8 +7303,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 8.94,
-          "renew": 9.85,
+          "register": 8.9,
+          "renew": 9.8,
           "transfer": 0
         }
       }
@@ -10236,8 +10236,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 7.96,
-          "renew": 7.96,
+          "register": 7.95,
+          "renew": 7.95,
           "transfer": 0
         }
       }
@@ -10562,9 +10562,9 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 7.43,
-          "renew": 7.43,
-          "transfer": 7.43
+          "register": 7.4,
+          "renew": 7.4,
+          "transfer": 7.4
         }
       }
     },
@@ -10995,8 +10995,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 12.01,
-          "renew": 12.05,
+          "register": 11.97,
+          "renew": 12.01,
           "transfer": 0
         }
       }
@@ -13699,8 +13699,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 19.77,
-          "renew": 16.97,
+          "register": 19.74,
+          "renew": 16.95,
           "transfer": 0
         }
       }
