@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:32:28.163Z",
+  "updatedAt": "2026-12-23T13:09:40.322Z",
   "registrars": [
     {
       "id": "porkbun",
@@ -1122,8 +1122,8 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 7.84,
-          "renew": 7.84,
+          "register": 7.85,
+          "renew": 7.85,
           "transfer": 0
         }
       }
@@ -2273,8 +2273,8 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 8.56,
-          "renew": 9.05,
+          "register": 8.59,
+          "renew": 9.08,
           "transfer": 8.98
         }
       }
@@ -3091,9 +3091,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 38.32,
-          "renew": 38.32,
-          "transfer": 38.32
+          "register": 38.28,
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -3117,9 +3117,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 38.32,
-          "renew": 38.32,
-          "transfer": 38.32
+          "register": 38.28,
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -3267,8 +3267,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 7.84,
-          "renew": 7.84,
+          "register": 7.85,
+          "renew": 7.85,
           "transfer": 0
         }
       }
@@ -3853,9 +3853,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 10.28,
-          "renew": 10.28,
-          "transfer": 10.28
+          "register": 10.27,
+          "renew": 10.27,
+          "transfer": 10.27
         }
       }
     },
@@ -10236,8 +10236,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 7.84,
-          "renew": 7.84,
+          "register": 7.85,
+          "renew": 7.85,
           "transfer": 0
         }
       }
@@ -10262,9 +10262,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 38.32,
-          "renew": 38.32,
-          "transfer": 38.32
+          "register": 38.28,
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -10288,9 +10288,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 38.32,
-          "renew": 38.32,
-          "transfer": 38.32
+          "register": 38.28,
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -10562,9 +10562,9 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 7.31,
-          "renew": 7.31,
-          "transfer": 7.31
+          "register": 7.3,
+          "renew": 7.3,
+          "transfer": 7.3
         }
       }
     },
@@ -11022,8 +11022,8 @@
       "prices": {
         "porkbun": {
           "register": 36.35,
-          "renew": 38.32,
-          "transfer": 38.32
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -11048,8 +11048,8 @@
       "prices": {
         "porkbun": {
           "register": 36.35,
-          "renew": 38.32,
-          "transfer": 38.32
+          "renew": 38.28,
+          "transfer": 38.28
         }
       }
     },
@@ -13705,8 +13705,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 19.5,
-          "renew": 16.74,
+          "register": 19.46,
+          "renew": 16.7,
           "transfer": 0
         }
       }
@@ -16039,9 +16039,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 10.28,
-          "renew": 10.28,
-          "transfer": 10.28
+          "register": 10.27,
+          "renew": 10.27,
+          "transfer": 10.27
         }
       }
     },
