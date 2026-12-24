@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:09:40.322Z",
+  "updatedAt": "2026-12-24T13:17:59.028Z",
   "registrars": [
     {
       "id": "porkbun",
@@ -2273,8 +2273,8 @@
       "popular": true,
       "prices": {
         "porkbun": {
-          "register": 8.59,
-          "renew": 9.08,
+          "register": 8.58,
+          "renew": 9.09,
           "transfer": 8.98
         }
       }
@@ -13705,8 +13705,8 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 19.46,
-          "renew": 16.7,
+          "register": 19.43,
+          "renew": 16.69,
           "transfer": 0
         }
       }
