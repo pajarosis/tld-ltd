@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:42:51.074Z",
+  "updatedAt": "2026-12-28T15:39:56.846Z",
   "registrars": [
     {
       "id": "porkbun",
@@ -3853,9 +3853,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 10.27,
-          "renew": 10.27,
-          "transfer": 10.27
+          "register": 10.26,
+          "renew": 10.26,
+          "transfer": 10.26
         }
       }
     },
@@ -16039,9 +16039,9 @@
       "popular": false,
       "prices": {
         "porkbun": {
-          "register": 10.27,
-          "renew": 10.27,
-          "transfer": 10.27
+          "register": 10.26,
+          "renew": 10.26,
+          "transfer": 10.26
         }
       }
     },
